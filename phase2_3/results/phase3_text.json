@@ -1,0 +1,100 @@
+[
+  {
+    "n_notes": 200,
+    "strategy": "newest",
+    "chars": 6711,
+    "approx_tokens": 1677,
+    "shown_whole": true,
+    "facts_kept": 7,
+    "facts_per_1k_tokens": 4.17,
+    "facts": "F13 F14 F15 F16 F17 F18 F19"
+  },
+  {
+    "n_notes": 200,
+    "strategy": "summary",
+    "chars": 5725,
+    "approx_tokens": 1431,
+    "shown_whole": true,
+    "facts_kept": 7,
+    "facts_per_1k_tokens": 4.89,
+    "facts": "F00 F01 F03 F05 F07 F08 F13",
+    "info_chunks": 8,
+    "info_share_chars": 848,
+    "info_chunks_cut_to_fit": 2
+  },
+  {
+    "n_notes": 200,
+    "strategy": "pinned",
+    "chars": 6796,
+    "approx_tokens": 1699,
+    "shown_whole": true,
+    "facts_kept": 18,
+    "facts_per_1k_tokens": 10.59,
+    "facts": "F00 F01 F02 F03 F04 F05 F07 F08 F09 F10 F11 F12 F13 F14 F16 F17 F18 F19",
+    "info_chunks": 8,
+    "info_pins_proposed": 49,
+    "info_pins_unique": 49,
+    "info_pins_dropped_for_space": 14
+  },
+  {
+    "n_notes": 200,
+    "strategy": "oracle",
+    "chars": 6700,
+    "approx_tokens": 1675,
+    "shown_whole": true,
+    "facts_kept": 20,
+    "facts_per_1k_tokens": 11.94,
+    "facts": "F00 F01 F02 F03 F04 F05 F06 F07 F08 F09 F10 F11 F12 F13 F14 F15 F16 F17 F18 F19",
+    "info_pins_unique": 20,
+    "info_pins_dropped_for_space": 0
+  },
+  {
+    "n_notes": 600,
+    "strategy": "newest",
+    "chars": 6738,
+    "approx_tokens": 1684,
+    "shown_whole": true,
+    "facts_kept": 3,
+    "facts_per_1k_tokens": 1.78,
+    "facts": "F17 F18 F19"
+  },
+  {
+    "n_notes": 600,
+    "strategy": "summary",
+    "chars": 4684,
+    "approx_tokens": 1171,
+    "shown_whole": true,
+    "facts_kept": 0,
+    "facts_per_1k_tokens": 0.0,
+    "facts": "",
+    "info_chunks": 24,
+    "info_share_chars": 281,
+    "info_chunks_cut_to_fit": 0
+  },
+  {
+    "n_notes": 600,
+    "strategy": "pinned",
+    "chars": 6790,
+    "approx_tokens": 1697,
+    "shown_whole": true,
+    "facts_kept": 8,
+    "facts_per_1k_tokens": 4.71,
+    "facts": "F00 F01 F02 F03 F04 F05 F18 F19",
+    "info_chunks": 24,
+    "info_pins_proposed": 144,
+    "info_pins_unique": 138,
+    "info_pins_dropped_for_space": 106
+  },
+  {
+    "n_notes": 600,
+    "strategy": "oracle",
+    "chars": 6720,
+    "approx_tokens": 1680,
+    "shown_whole": true,
+    "facts_kept": 20,
+    "facts_per_1k_tokens": 11.9,
+    "facts": "F00 F01 F02 F03 F04 F05 F06 F07 F08 F09 F10 F11 F12 F13 F14 F15 F16 F17 F18 F19",
+    "info_pins_unique": 20,
+    "info_pins_dropped_for_space": 0
+  }
+]

@@ -1,0 +1,8 @@
+ 200 newest   chars= 6711 whole=True facts= 7 {}
+ 200 summary  chars= 5725 whole=True facts= 7 {'chunks': 8, 'share_chars': 848, 'chunks_cut_to_fit': 2}
+ 200 pinned   chars= 6796 whole=True facts=18 {'chunks': 8, 'pins_proposed': 49, 'pins_unique': 49, 'pins_dropped_for_space': 14}
+ 200 oracle   chars= 6700 whole=True facts=20 {'pins_unique': 20, 'pins_dropped_for_space': 0}
+ 600 newest   chars= 6738 whole=True facts= 3 {}
+ 600 summary  chars= 4684 whole=True facts= 0 {'chunks': 24, 'share_chars': 281, 'chunks_cut_to_fit': 0}
+ 600 pinned   chars= 6790 whole=True facts= 8 {'chunks': 24, 'pins_proposed': 144, 'pins_unique': 138, 'pins_dropped_for_space': 106}
+ 600 oracle   chars= 6720 whole=True facts=20 {'pins_unique': 20, 'pins_dropped_for_space': 0}

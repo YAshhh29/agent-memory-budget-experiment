@@ -1,0 +1,6 @@
+start 13:45
+phase2 extra done 14:16
+phase3 text done 15:00
+phase3 answers done 15:57
+llama done 16:06
+llama full done 16:59

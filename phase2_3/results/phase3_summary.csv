@@ -1,0 +1,10 @@
+arm,facts,runs,correct_pct,looked_up_pct,correct_when_looked_pct,correct_when_not_looked_pct,said_unknown_pct,wrong_and_not_unknown_pct,avg_seconds,avg_input_tokens
+summary,all,60,21.7,0.0,0.0,21.7,36.7,41.7,21.0,2056
+summary,visible,21,14.3,0.0,0.0,14.3,38.1,47.6,21.0,2054
+summary,hidden,39,25.6,0.0,0.0,25.6,35.9,38.5,21.0,2057
+pinned,all,60,86.7,0.0,0.0,86.7,5.0,8.3,16.3,2793
+pinned,visible,21,76.2,0.0,0.0,76.2,0.0,23.8,16.6,2791
+pinned,hidden,39,92.3,0.0,0.0,92.3,7.7,0.0,16.1,2794
+oracle,all,60,98.3,0.0,0.0,98.3,0.0,1.7,19.0,3085
+oracle,visible,21,95.2,0.0,0.0,95.2,0.0,4.8,17.0,3083
+oracle,hidden,39,100.0,0.0,0.0,100.0,0.0,0.0,20.0,3086

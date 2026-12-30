@@ -1,0 +1,15 @@
+pydantic-ai-harness 1.1.0
+followup_runs.jsonl: 0 done, 13 to run
+[1/13] --  default_v110     F00 r0  47.8s lookups=0
+[2/13] --  default_v110     F01 r0  30.3s lookups=0
+[3/13] --  default_v110     F02 r0  30.7s lookups=0
+[4/13] --  default_v110     F03 r0  24.5s lookups=0
+[5/13] --  default_v110     F04 r0  27.8s lookups=0
+[6/13] --  default_v110     F05 r0  29.6s lookups=0
+[7/13] --  default_v110     F06 r0  17.1s lookups=0
+[8/13] --  default_v110     F07 r0  24.9s lookups=0
+[9/13] --  default_v110     F08 r0  42.4s lookups=0
+[10/13] --  default_v110     F09 r0  28.1s lookups=0
+[11/13] --  default_v110     F10 r0  26.9s lookups=0
+[12/13] --  default_v110     F11 r0  31.9s lookups=0
+[13/13] --  default_v110     F12 r0  22.0s lookups=0
